@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bee Studio — Botanical Wellness Sanctuary</title>
+  <meta name="description" content="Bee Studio — a botanical luxury sanctuary for massage, facial rituals, and deep restoration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">🐝</span>
+        <span class="logo-text-wrap">
+          <span class="logo-text">Bee Studio</span>
+          <span class="logo-tagline">Beauty &amp; Wellness</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#packages" data-i18n="nav.packages">Packages</a>
+        <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+        <a href="#testimonials" data-i18n="nav.stories">Stories</a>
+        <a href="#booking" class="nav-cta" data-i18n="nav.book">Book Now</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Theme switcher -->
+        <div class="theme-switcher" id="themeSwitcher">
+          <button type="button" class="theme-btn" id="themeBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Switch theme">
+            <span id="themeIcon">🎨</span>
+          </button>
+          <ul class="theme-menu" id="themeMenu" role="listbox" hidden>
+            <li role="option" data-theme="theme1" tabindex="0" aria-selected="true">
+              <span class="theme-preview preview-theme1"></span>
+              <span>Theme 1 · Botanical Luxe</span>
+            </li>
+            <li role="option" data-theme="theme2" tabindex="0">
+              <span class="theme-preview preview-theme2"></span>
+              <span>Theme 2 · Midnight Noir</span>
+            </li>
+            <li role="option" data-theme="theme3" tabindex="0">
+              <span class="theme-preview preview-theme3"></span>
+              <span>Theme 3 · Golden Hour</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Language switcher -->
+        <div class="lang-switcher" id="langSwitcher">
+          <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Change language">
+            <span class="lang-flag" id="langFlag">🇬🇧</span>
+            <span class="lang-code" id="langCode">EN</span>
+            <span class="lang-chevron" aria-hidden="true">▾</span>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox" hidden>
+            <li role="option" data-lang="vi" tabindex="0">
+              <span class="lang-flag">🇻🇳</span>
+              <span class="lang-name">Tiếng Việt</span>
+            </li>
+            <li role="option" data-lang="en" tabindex="0">
+              <span class="lang-flag">🇬🇧</span>
+              <span class="lang-name">English</span>
+            </li>
+            <li role="option" data-lang="cs" tabindex="0">
+              <span class="lang-flag">🇨🇿</span>
+              <span class="lang-name">Čeština</span>
+            </li>
+          </ul>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <p class="eyebrow fade-up" data-i18n="hero.eyebrow">Botanical Wellness · Est. 2019</p>
+        <h1 class="fade-up delay-1" data-i18n-html="hero.title">
+          Where stillness<br />
+          <em>becomes</em> beauty
+        </h1>
+        <p class="hero-sub fade-up delay-2" data-i18n="hero.sub">
+          A sanctuary of soft light, warm oils, and quiet rituals.
+          Restore your body. Soften your mind. Leave glowing.
+        </p>
+        <div class="hero-actions fade-up delay-3">
+          <a href="#booking" class="btn btn-primary" data-i18n="hero.cta1">Reserve Your Ritual</a>
+          <a href="#services" class="btn btn-ghost" data-i18n="hero.cta2">Explore Services</a>
+        </div>
+        <div class="hero-stats fade-up delay-4">
+          <div class="stat">
+            <strong>12k+</strong>
+            <span data-i18n="hero.stat1">Guests restored</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>4.9</strong>
+            <span data-i18n="hero.stat2">Average rating</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>28</strong>
+            <span data-i18n="hero.stat3">Signature rituals</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-card about-card-main">
+            <div class="about-image" style="--img: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80')"></div>
+          </div>
+          <div class="about-card about-card-float">
+            <div class="about-image" style="--img: url('https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=600&q=80')"></div>
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">7</span>
+            <span class="badge-label" data-i18n-html="about.badge">Years of<br />quiet care</span>
+          </div>
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">Our philosophy</p>
+          <h2 data-i18n="about.title">Crafted for those who crave calm</h2>
+          <p data-i18n="about.p1">
+            Velora was born from a simple belief: modern life is loud, and the body
+            keeps score. Our therapists blend ancient botanical traditions with
+            contemporary spa science — no rush, no noise, only intentional care.
+          </p>
+          <p data-i18n="about.p2">
+            Every treatment room is scented with house-blended oils, lit by warm
+            amber light, and designed so you forget the outside world for a while.
+          </p>
+          <ul class="check-list">
+            <li data-i18n="about.li1">Organic, cruelty-free product lines</li>
+            <li data-i18n="about.li2">Certified therapists & estheticians</li>
+            <li data-i18n="about.li3">Private suites with steam & rain showers</li>
+            <li data-i18n="about.li4">Complimentary herbal tea ritual</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="services.eyebrow">What we offer</p>
+          <h2 data-i18n="services.title">Signature rituals</h2>
+          <p class="section-sub" data-i18n="services.sub">Choose a single treatment or build your own escape.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">✦</span>
+              <span class="service-num">01</span>
+            </div>
+            <h3 data-i18n="services.s1.title">Velora Deep Tissue</h3>
+            <p data-i18n="services.s1.desc">Slow, intentional pressure to release chronic tension in the neck, back, and hips.</p>
+            <div class="service-meta">
+              <span class="service-time" data-i18n="services.s1.time">60 / 90 min</span>
+              <strong class="service-price" data-i18n="services.s1.price">from $118</strong>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">❀</span>
+              <span class="service-num">02</span>
+            </div>
+            <h3 data-i18n="services.s2.title">Lotus Glow Facial</h3>
+            <p data-i18n="services.s2.desc">Double cleanse, enzyme polish, botanical serum layering, and jade cooling finish.</p>
+            <div class="service-meta">
+              <span class="service-time" data-i18n="services.s2.time">75 min</span>
+              <strong class="service-price" data-i18n="services.s2.price">$145</strong>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">☾</span>
+              <span class="service-num">03</span>
+            </div>
+            <h3 data-i18n="services.s3.title">Moonstone Hot Stone</h3>
+            <p data-i18n="services.s3.desc">Heated basalt stones glide along meridians while warm oil soothes the nervous system.</p>
+            <div class="service-meta">
+              <span class="service-time" data-i18n="services.s3.time">90 min</span>
+              <strong class="service-price" data-i18n="services.s3.price">$168</strong>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">◎</span>
+              <span class="service-num">04</span>
+            </div>
+            <h3 data-i18n="services.s4.title">Aromatherapy Escape</h3>
+            <p data-i18n="services.s4.desc">Custom oil blend, lymphatic strokes, and guided breathwork for full-body ease.</p>
+            <div class="service-meta">
+              <span class="service-time" data-i18n="services.s4.time">60 min</span>
+              <strong class="service-price" data-i18n="services.s4.price">$98</strong>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">✧</span>
+              <span class="service-num">05</span>
+            </div>
+            <h3 data-i18n="services.s5.title">Scalp & Crown Ritual</h3>
+            <p data-i18n="services.s5.desc">Indian head massage with warm coconut oil, pressure points, and tension melt.</p>
+            <div class="service-meta">
+              <span class="service-time" data-i18n="services.s5.time">45 min</span>
+              <strong class="service-price" data-i18n="services.s5.price">$72</strong>
+            </div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">❋</span>
+              <span class="service-num">06</span>
+            </div>
+            <h3 data-i18n="services.s6.title">Body Polish & Wrap</h3>
+            <p data-i18n="services.s6.desc">Sea salt scrub, mineral clay wrap, and hydrating mist for silk-soft skin.</p>
+            <div class="service-meta">
+              <span class="service-time" data-i18n="services.s6.time">80 min</span>
+              <strong class="service-price" data-i18n="services.s6.price">$152</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages" id="packages">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="packages.eyebrow">Curated experiences</p>
+          <h2 data-i18n="packages.title">Day packages</h2>
+          <p class="section-sub" data-i18n="packages.sub">Save when you stay longer. Perfect for birthdays, couples, or a solo reset.</p>
+        </div>
+        <div class="packages-grid">
+          <article class="package-card reveal">
+            <div class="package-top">
+              <span class="package-icon" aria-hidden="true">☼</span>
+              <span class="package-tier" data-i18n="packages.p1.tier">Essential</span>
+            </div>
+            <h3 data-i18n="packages.p1.title">Morning Soft Reset</h3>
+            <div class="package-price-row">
+              <span class="package-amount">$189</span>
+              <span class="package-unit" data-i18n="packages.perGuest">/ guest</span>
+            </div>
+            <ul class="package-list">
+              <li data-i18n="packages.p1.li1">Aromatherapy massage (60 min)</li>
+              <li data-i18n="packages.p1.li2">Express glow facial (30 min)</li>
+              <li data-i18n="packages.p1.li3">Herbal tea & fruit plate</li>
+              <li data-i18n="packages.p1.li4">Lounge access (2 hrs)</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline package-btn" data-i18n="packages.book">Book package</a>
+          </article>
+
+          <article class="package-card package-featured reveal">
+            <div class="package-ribbon" data-i18n="packages.p2.ribbon">Most loved</div>
+            <div class="package-top">
+              <span class="package-icon" aria-hidden="true">✦</span>
+              <span class="package-tier" data-i18n="packages.p2.tier">Signature</span>
+            </div>
+            <h3 data-i18n="packages.p2.title">Velora Full Day</h3>
+            <div class="package-price-row">
+              <span class="package-amount">$329</span>
+              <span class="package-unit" data-i18n="packages.perGuest">/ guest</span>
+            </div>
+            <ul class="package-list">
+              <li data-i18n="packages.p2.li1">Hot stone massage (90 min)</li>
+              <li data-i18n="packages.p2.li2">Lotus glow facial (75 min)</li>
+              <li data-i18n="packages.p2.li3">Body polish (40 min)</li>
+              <li data-i18n="packages.p2.li4">Private steam suite</li>
+              <li data-i18n="packages.p2.li5">Lunch + champagne toast</li>
+            </ul>
+            <a href="#booking" class="btn btn-primary package-btn" data-i18n="packages.book">Book package</a>
+          </article>
+
+          <article class="package-card reveal">
+            <div class="package-top">
+              <span class="package-icon" aria-hidden="true">♡</span>
+              <span class="package-tier" data-i18n="packages.p3.tier">Couples</span>
+            </div>
+            <h3 data-i18n="packages.p3.title">Twin Flame Ritual</h3>
+            <div class="package-price-row">
+              <span class="package-amount">$498</span>
+              <span class="package-unit" data-i18n="packages.perCouple">/ couple</span>
+            </div>
+            <ul class="package-list">
+              <li data-i18n="packages.p3.li1">Side-by-side massage (75 min)</li>
+              <li data-i18n="packages.p3.li2">Shared facial ritual</li>
+              <li data-i18n="packages.p3.li3">Couples soak & candle suite</li>
+              <li data-i18n="packages.p3.li4">Dessert & sparkling tea</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline package-btn" data-i18n="packages.book">Book package</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="gallery.eyebrow">Atmosphere</p>
+          <h2 data-i18n="gallery.title">Inside Velora</h2>
+        </div>
+        <div class="gallery-grid reveal">
+          <div class="gallery-item tall" style="--img: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=80')"></div>
+          <div class="gallery-item" style="--img: url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=700&q=80')"></div>
+          <div class="gallery-item" style="--img: url('https://images.unsplash.com/photo-1596178060810-72f53ce9a65c?w=700&q=80')"></div>
+          <div class="gallery-item wide" style="--img: url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900&q=80')"></div>
+          <div class="gallery-item" style="--img: url('https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=700&q=80')"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="testimonials.eyebrow">Guest stories</p>
+          <h2 data-i18n="testimonials.title">Soft words from soft places</h2>
+        </div>
+        <div class="testimonial-slider reveal">
+          <button class="slider-btn prev" id="prevTestimonial" aria-label="Previous">‹</button>
+          <div class="testimonial-track" id="testimonialTrack">
+            <blockquote class="testimonial active">
+              <p data-i18n="testimonials.t1.quote">“I came in carrying a week of deadlines and left feeling like someone had turned the volume of the world down. The Moonstone treatment is pure magic.”</p>
+              <footer>
+                <strong>Amelia R.</strong>
+                <span data-i18n="testimonials.t1.meta">Regular guest · San Francisco</span>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p data-i18n="testimonials.t2.quote">“The couples package was the best anniversary gift we could have given ourselves. Quiet, beautiful, and so thoughtfully paced.”</p>
+              <footer>
+                <strong>Jordan & Mei</strong>
+                <span data-i18n="testimonials.t2.meta">Twin Flame Ritual</span>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p data-i18n="testimonials.t3.quote">“Finally a spa that doesn’t feel rushed. Every product smelled like a garden after rain. My skin has never been this calm.”</p>
+              <footer>
+                <strong>Priya K.</strong>
+                <span data-i18n="testimonials.t3.meta">Lotus Glow Facial</span>
+              </footer>
+            </blockquote>
+          </div>
+          <button class="slider-btn next" id="nextTestimonial" aria-label="Next">›</button>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots"></div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy reveal">
+          <p class="eyebrow" data-i18n="booking.eyebrow">Reserve</p>
+          <h2 data-i18n="booking.title">Book your next quiet hour</h2>
+          <p data-i18n="booking.desc">
+            Tell us what you need — we’ll match you with the right therapist
+            and ritual. Confirmation arrives within a few hours.
+          </p>
+          <div class="contact-bits">
+            <div>
+              <span class="bit-label" data-i18n="booking.visit">Visit</span>
+              <p>248 Willow Lane<br />Portland, OR 97205</p>
+            </div>
+            <div>
+              <span class="bit-label" data-i18n="booking.hours">Hours</span>
+              <p data-i18n-html="booking.hoursValue">Tue–Sun · 9am – 8pm<br />Closed Mondays</p>
+            </div>
+            <div>
+              <span class="bit-label" data-i18n="booking.contact">Contact</span>
+              <p>hello@veloraspa.com<br />(503) 555-0192</p>
+            </div>
+          </div>
+        </div>
+        <form class="booking-form reveal" id="bookingForm">
+          <div class="form-row">
+            <label>
+              <span data-i18n="form.name">Full name</span>
+              <input type="text" name="name" data-i18n-placeholder="form.namePh" placeholder="Your name" required />
+            </label>
+            <label>
+              <span data-i18n="form.email">Email</span>
+              <input type="email" name="email" data-i18n-placeholder="form.emailPh" placeholder="you@email.com" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span data-i18n="form.phone">Phone</span>
+              <input type="tel" name="phone" data-i18n-placeholder="form.phonePh" placeholder="(555) 000-0000" />
+            </label>
+            <label>
+              <span data-i18n="form.date">Preferred date</span>
+              <input type="date" name="date" required />
+            </label>
+          </div>
+          <label>
+            <span data-i18n="form.service">Service or package</span>
+            <select name="service" required>
+              <option value="" data-i18n="form.servicePh">Select a ritual…</option>
+              <option value="s1" data-i18n="services.s1.title">Velora Deep Tissue</option>
+              <option value="s2" data-i18n="services.s2.title">Lotus Glow Facial</option>
+              <option value="s3" data-i18n="services.s3.title">Moonstone Hot Stone</option>
+              <option value="s4" data-i18n="services.s4.title">Aromatherapy Escape</option>
+              <option value="s5" data-i18n="services.s5.title">Scalp & Crown Ritual</option>
+              <option value="s6" data-i18n="services.s6.title">Body Polish & Wrap</option>
+              <option value="p1" data-i18n="form.optP1">Morning Soft Reset Package</option>
+              <option value="p2" data-i18n="form.optP2">Velora Full Day Package</option>
+              <option value="p3" data-i18n="form.optP3">Twin Flame Ritual (Couples)</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="form.notes">Notes (optional)</span>
+            <textarea name="notes" rows="3" data-i18n-placeholder="form.notesPh" placeholder="Preferences, allergies, special occasion…"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">Request booking</button>
+          <p class="form-note" data-i18n="form.note">This is a demo form — no data is sent to a server.</p>
+          <div class="form-success" id="formSuccess" hidden data-i18n="form.success">
+            ✦ Thank you. Your request has been noted. We’ll be in touch soon.
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark">🐝</span>
+          <span class="logo-text-wrap">
+            <span class="logo-text">Bee Studio</span>
+            <span class="logo-tagline">Beauty &amp; Wellness</span>
+          </span>
+        </a>
+        <p data-i18n-html="footer.tagline">Botanical wellness sanctuary.<br />Soft light. Warm oils. Quiet care.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#packages" data-i18n="nav.packages">Packages</a>
+        <a href="#booking" data-i18n="footer.book">Book</a>
+      </div>
+      <p class="footer-copy" data-i18n="footer.copy">© 2026 Bee Studio. Built as a demo website.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
